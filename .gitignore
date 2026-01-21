@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++
+*.o
+*.obj
+motion_profile
+motion_profile.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+profile_output.csv
+profile_plot.png
